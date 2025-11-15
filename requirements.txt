@@ -1,5 +1,3 @@
-Só Podia Dar Nisso… 🙉😹
-😹🙉 Só Podia Dar Nisso  - Gostou Então segue e deixa aquele like 😎👍
 PyYAML==6.0
 google-api-python-client==2.108.0
 google-auth-oauthlib==1.1.0
