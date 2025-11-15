@@ -1,0 +1,41 @@
+app:
+  name: "Viral Pilot"
+  version: "1.1.0"
+
+scheduler:
+  interval_minutes: 30
+  start_time: "00:00"
+  end_time: "23:59"
+  max_retries: 3
+
+download:
+  max_retries: 3
+  timeout_seconds: 30
+  download_dir: "data/downloaded_videos/raw/khndeh_5814"
+
+upload:
+  enabled: true
+  platforms:
+    - "youtube"
+  max_videos_per_run: 1
+
+  youtube:
+    enabled: true
+    channel_id: "UCJJzVZ20vWLjNpqL4liY_0Q"
+    category_id: "22"
+    privacy_status: "public"
+    default_language: "pt"
+    tags: ["funvideos"]
+    self_declared_made_for_kids: false
+
+paths:
+  links_file: "data/input/video_links.txt"
+  processed_links: "data/uploaded/processed_links.txt"
+  uploaded_videos: "data/uploaded/videos.json"
+  processed_videos: "data/uploaded/processed_videos.json"
+  log_file: "data/logs/viral_pilot.log"
+
+logging:
+  level: "INFO"
+  max_file_size: "10MB"
+  backup_count: 5

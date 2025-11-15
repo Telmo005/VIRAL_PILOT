@@ -1,0 +1,29 @@
+# Credenciais
+config/credentials.yaml
+config/client_secrets.json
+config/youtube_credentials.json
+
+# Dados sensíveis
+data/uploaded/
+data/downloaded_videos/
+
+# Logs
+data/logs/*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.python-version
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
